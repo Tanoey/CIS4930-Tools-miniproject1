@@ -2,3 +2,5 @@ answerstoquestions.txt
 credentials.txt
 *.png
 server.log
+.venv
+__pycache__
